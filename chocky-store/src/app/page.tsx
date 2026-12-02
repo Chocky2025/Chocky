@@ -340,7 +340,6 @@ export default function HomePage() {
         </div>
       )}
 
-      {/* Barra superior */}
       <header className="sticky top-0 z-40 border-b border-white/10 bg-[#070709]/85 backdrop-blur-md">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-5 py-4">
           <Link href="/" className="flex items-center gap-3">
@@ -408,7 +407,6 @@ export default function HomePage() {
         </div>
       </header>
 
-      {/* Panel lateral del carrito */}
       {cartOpen && (
         <div className="fixed inset-0 z-50 flex justify-end bg-black/75 backdrop-blur-xs">
           <div className="flex h-full w-full max-w-md flex-col justify-between border-l border-white/15 bg-[#0d0d12] p-6">
@@ -500,7 +498,6 @@ export default function HomePage() {
         </div>
       )}
 
-      {/* Portada principal */}
       <section className="relative mx-auto max-w-6xl px-5 pt-14 pb-20 md:pt-20 md:pb-24">
         <div className="pointer-events-none absolute -top-10 left-1/2 -z-0 h-72 w-72 -translate-x-1/2 rounded-full bg-[#ff2a85]/15 blur-3xl" />
 
@@ -542,7 +539,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Catálogo conectado a Sanity */}
       <section id="catalogo" className="mx-auto max-w-6xl py-16 px-5">
         <div className="mb-8 flex flex-col gap-4">
           <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
@@ -684,7 +680,6 @@ export default function HomePage() {
                       </span>
                     </div>
 
-                    {/* Colores */}
                     <div className="mt-3.5">
                       <p className="mb-1.5 text-[10px] font-bold tracking-[0.16em] uppercase text-zinc-400">
                         Color: <span className="text-white">{activeColor}</span>
@@ -712,7 +707,6 @@ export default function HomePage() {
                       </div>
                     </div>
 
-                    {/* Tallas */}
                     <div className="mt-3.5 flex flex-wrap items-center gap-2">
                       {sizes.map((sz) => (
                         <button
@@ -763,7 +757,6 @@ export default function HomePage() {
         )}
       </section>
 
-      {/* Sección de estrellas dobles */}
       <section
         id="simbolos"
         className="border-t border-white/10 bg-[#0c0c10] py-16 px-5"
